@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Change text in button click</title>
+  </head>
+  <body>
+    <!-- Change text in button click -->
+    <p id="mainId">Change text in button click</p>
+    <button id="newBtn">Button</button>
+    <script>
+        const newHead=document.getElementById("mainId");
+        const newBtn=document.getElementById("newBtn");
+
+        newBtn.addEventListener("click",()=>{
+            mainId.textContent="Hello World!";
+        });
+    </script>
+  </body>
+</html>
